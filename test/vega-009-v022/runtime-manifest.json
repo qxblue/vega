@@ -1,0 +1,195 @@
+{
+  "version": "0.2.2",
+  "release": "owner-test",
+  "assets": [
+    {
+      "path": "assets/libra/animations/vega-activate/00.png",
+      "bytes": 191422,
+      "sha256": "bc2a6e18e022173423abecd245984413b06c547c828e4b9b6a0038bf1017b482",
+      "git_blob": "a23965c14cab5c9d8ec73e4aef72602074973c33"
+    },
+    {
+      "path": "assets/libra/animations/vega-activate/03.png",
+      "bytes": 202149,
+      "sha256": "044900b18131eec99d804e96a93fe7dffe97c96503ff422c88e085fd2d0a6bb4",
+      "git_blob": "799a0e24d93ccefbd7b9245b1438cf998efd1ecf"
+    },
+    {
+      "path": "assets/libra/animations/vega-activate/06.png",
+      "bytes": 203448,
+      "sha256": "cba0b526ef34514d3d10625525346cce6baf4a01578dd5ecde4d2ab5598f40ce",
+      "git_blob": "212d5864e11d75964d45154c76e2ab173081939c"
+    },
+    {
+      "path": "assets/libra/animations/vega-activate/09.png",
+      "bytes": 200947,
+      "sha256": "9591a999eb0bc663ed3bcc3daba8db1fc6006986a14d3eb6ff7100519e82beb1",
+      "git_blob": "8afbb02e91958c53a8a6f39f77627dd72f782576"
+    },
+    {
+      "path": "assets/libra/effects/blue-glow.png",
+      "bytes": 12994,
+      "sha256": "557b1b1bf852a9b85376071694eb9c99fdcb12694a955a941c327b78917cae77",
+      "git_blob": "3ed480dd3d6a12f4e3d7bc9702d04c62fe3bc721"
+    },
+    {
+      "path": "assets/libra/effects/contact-shadow.png",
+      "bytes": 5003,
+      "sha256": "d5a54bcba0543f565f05e659a6280f1d871ff8ba69b3d03c04e224efb7d390c4",
+      "git_blob": "332626214b56cfadd9d82fb8dee93f1be0dc967b"
+    },
+    {
+      "path": "assets/libra/effects/gold-glow.png",
+      "bytes": 12996,
+      "sha256": "bb68a8df0c2c19c0678204d1f2ffc5c46adbfb118a59472ff8a1500e5c189ac9",
+      "git_blob": "a31081e354b73ad60f16ffe5d21d2642481353b6"
+    },
+    {
+      "path": "assets/libra/scenery/parallax/aqueduct-waterfalls-repeat.webp",
+      "bytes": 104458,
+      "sha256": "90963462904e6a09b4243ad729d39674fbd4836be1012fc7141c55acdbe3520e",
+      "git_blob": "e110bdec18c6e14eb635ada547fb0abc95673517"
+    },
+    {
+      "path": "assets/libra/scenery/parallax/mist-valley-repeat.webp",
+      "bytes": 50924,
+      "sha256": "8d6d5ba7b9eee4c19c3112885b81fdd4d1d13eebf514fd08e8456b133a458bbe",
+      "git_blob": "409dbc350ce746a90cbb5d3e91f982d6eff7cae3"
+    },
+    {
+      "path": "assets/libra/sprites/axle.png",
+      "bytes": 5565,
+      "sha256": "0fb352e5991b2e5879ca01ccddc8b9b0974567970733cff8a8a547f381407d0e",
+      "git_blob": "a31479fe4c90ef885dc5c0ba15dbd713142ddb02"
+    },
+    {
+      "path": "assets/libra/sprites/beam-deck.png",
+      "bytes": 31236,
+      "sha256": "0fd0b7e6aeabb944521e39d5113b995884a520a02dc7caf4750992c3d80bdbc3",
+      "git_blob": "7cfff593eacbebcdb184c8fb242a774e66a560ce"
+    },
+    {
+      "path": "assets/libra/sprites/column.png",
+      "bytes": 11967,
+      "sha256": "919a050f1506ef0874b7058411c273ad2f75fabb1b0f1057f2e12f84ed25fd3a",
+      "git_blob": "0ed4000f2486fc18d44561d534d3f0d4ed857223"
+    },
+    {
+      "path": "assets/libra/sprites/crystal.png",
+      "bytes": 6063,
+      "sha256": "48e4f9eaa3bd84e7bd35823328ffc19dcb7a3b99d6eddc1200f9623236a5098a",
+      "git_blob": "9fb8e7ebf24b38b2e606ef87985dc190dda60867"
+    },
+    {
+      "path": "assets/libra/sprites/flower-cluster.png",
+      "bytes": 29125,
+      "sha256": "aa7e9a50d9a19ce210b1e9fca2cbcfb922dc3f7e87616869dcfa5f6fa5a37a48",
+      "git_blob": "02259cabfdb26673903c1da7dd36e01b95361685"
+    },
+    {
+      "path": "assets/libra/sprites/libra-banner.png",
+      "bytes": 10425,
+      "sha256": "204d68d058ee0a915e2a2a9fa160aba2e2db12011ea717951edaaa9f1f6882a9",
+      "git_blob": "6a20dab03605b5f23c53714bd48591bd54f5562c"
+    },
+    {
+      "path": "assets/libra/sprites/observatory.png",
+      "bytes": 33486,
+      "sha256": "73d49b712d666c311e8143879eca6391e05a0f4da521a86721a4b33bf5faae05",
+      "git_blob": "a6364be13187642b4d40b9aab31bbbcaf8f85bf7"
+    },
+    {
+      "path": "assets/libra/sprites/refined-cradle.png",
+      "bytes": 198105,
+      "sha256": "8240c51f9763a0675a4fbd2476bc5ddc1b306e7d014d1ef73c5d186ceb8d28f4",
+      "git_blob": "bf2b0e904999153b247f421fab956013f0e9372b"
+    },
+    {
+      "path": "assets/libra/sprites/refined-deck.png",
+      "bytes": 102421,
+      "sha256": "c10c6f5e32a9e0b2075b3bd7837fc7657781496cdb7bd43e9c410ec2af2e74e7",
+      "git_blob": "e24b3d91e1f7a80697b57c3da91a06887c07ffe6"
+    },
+    {
+      "path": "assets/libra/sprites/refined-mass.png",
+      "bytes": 178320,
+      "sha256": "9671f8e3e5b935746f42caa73aa51515a9a1b527cf2896f12b1529f212ec900d",
+      "git_blob": "ce4a14f5d17c75d018da10069ed55460308926c3"
+    },
+    {
+      "path": "assets/libra/sprites/refined-pivot.png",
+      "bytes": 196812,
+      "sha256": "e30cb9c5db3b79c09a9aab85c3175a8943933aa816531e70b2d69e141fb52e73",
+      "git_blob": "bb0bc345512ce5598a7099dc3df7f93e562b7c5c"
+    },
+    {
+      "path": "assets/libra/sprites/refined-vega.png",
+      "bytes": 214309,
+      "sha256": "2c57ac98fface98eb78347931ac7b2315014dd8be7d583bd13d679013ef618e0",
+      "git_blob": "db2f45cdbde6eebe10cf5cc54e7771c73a5e846e"
+    },
+    {
+      "path": "assets/libra/sprites/stone-arch.png",
+      "bytes": 21915,
+      "sha256": "ae14583b8b42b5200b8f72874d77f6ddca33a181fc3e8d14f03e19c0531655d3",
+      "git_blob": "70b2dc95caead9022fd5ac397aa06800e78c2561"
+    },
+    {
+      "path": "assets/libra/sprites/stone-tile.png",
+      "bytes": 19581,
+      "sha256": "06ac5290d6fdd8145843e55fbcf573bf2c477fc35362f689e0f08079c244abc7",
+      "git_blob": "2ba76b9b649823a4e171ca290b481c50901ba31b"
+    },
+    {
+      "path": "assets/libra/ui/fullscreen.svg",
+      "bytes": 311,
+      "sha256": "cc1d6ce9155a7936920f8c57a398f63aa381a1200a8ffe2f2d51e12cc1470630",
+      "git_blob": "e17d5e9bdc4e1aa6d30d4e3db9ba1e60fbc9ed8e"
+    },
+    {
+      "path": "assets/libra/ui/pause.svg",
+      "bytes": 273,
+      "sha256": "33623c108860768f32102b7476e30de5710d200246801822aac40bb734e7f87c",
+      "git_blob": "da42f0bcdd7ace811d70a9ff1846c2a377ed005a"
+    },
+    {
+      "path": "assets/libra/ui/play.svg",
+      "bytes": 274,
+      "sha256": "5dc1a628a6a6e8c130c1f2221b0ad55d6c696272221dd1a2cbb60c380bfdeff0",
+      "git_blob": "3b5004180716f5904d2211a79756d18d2a5eb883"
+    },
+    {
+      "path": "assets/libra/ui/reset.svg",
+      "bytes": 292,
+      "sha256": "40ce063cd4c1044c2324570c5ec6385f456897e4eb9add4cb935879810cf98f5",
+      "git_blob": "eb607a3a1500b0dfbc0c6320208530f0aad96a0b"
+    },
+    {
+      "path": "assets/libra/ui/rewind.svg",
+      "bytes": 297,
+      "sha256": "2dd860e297f2abab19be6c4ac8870e84f4fe80ae08e8aee4325d84c0b8cee4b0",
+      "git_blob": "95a7bf16736c641b933b391a40717dc2415b08fe"
+    },
+    {
+      "path": "assets/libra/scenery/first-pulse-distant.png",
+      "bytes": 541904,
+      "git_blob": "b7065ca00772930072861527341176298509423f"
+    },
+    {
+      "path": "assets/libra/scenery/first-pulse-left-terrace.png",
+      "bytes": 344474,
+      "git_blob": "d34bb947410d74e13989b75510d6a3d55a687dfe"
+    },
+    {
+      "path": "assets/libra/scenery/first-pulse-right-terrace.png",
+      "bytes": 332740,
+      "git_blob": "6fb3c8b16d73eb7c6e783b8a7b030b0192e595ba"
+    },
+    {
+      "path": "assets/libra/scenery/second-pulse-distant.png",
+      "bytes": 304099,
+      "git_blob": "bc54ad70b21c0835e78abeb2f3e227c856864929",
+      "sha256": "33a75c4db337ebe1d3a6074c61ae0152e8220a8ed7074804f81416fb1a1e42e8"
+    }
+  ]
+}
