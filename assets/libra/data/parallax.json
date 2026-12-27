@@ -1,0 +1,35 @@
+[
+  {
+    "file": "scenery/parallax/sky-mountains-repeat.webp",
+    "speed": 0.12,
+    "sizePx": [
+      1092,
+      73
+    ],
+    "repeatX": true,
+    "opaque": true,
+    "method": "mirrored source strip"
+  },
+  {
+    "file": "scenery/parallax/aqueduct-waterfalls-repeat.webp",
+    "speed": 0.45,
+    "sizePx": [
+      1092,
+      65
+    ],
+    "repeatX": true,
+    "opaque": true,
+    "method": "mirrored source strip"
+  },
+  {
+    "file": "scenery/parallax/mist-valley-repeat.webp",
+    "speed": 0.25,
+    "sizePx": [
+      1092,
+      58
+    ],
+    "repeatX": true,
+    "opaque": true,
+    "method": "mirrored source strip"
+  }
+]

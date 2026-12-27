@@ -1,0 +1,14 @@
+{
+  "contactShadow": {
+    "file": "effects/contact-shadow.png",
+    "blend": "normal"
+  },
+  "blueGlow": {
+    "file": "effects/blue-glow.png",
+    "blend": "add"
+  },
+  "goldGlow": {
+    "file": "effects/gold-glow.png",
+    "blend": "add"
+  }
+}

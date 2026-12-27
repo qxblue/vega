@@ -1,0 +1,141 @@
+{
+  "vega": {
+    "file": "sprites/refined-vega.png",
+    "sizePx": [
+      331,
+      309
+    ],
+    "originPx": [
+      165.5,
+      154.5
+    ],
+    "pivotPx": [
+      165.5,
+      154.5
+    ],
+    "collision": {
+      "type": "circle",
+      "radiusPx": 154.5
+    },
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "deck": {
+    "file": "sprites/refined-deck.png",
+    "sizePx": [
+      420,
+      136
+    ],
+    "originPx": [
+      210.0,
+      68.0
+    ],
+    "pivotPx": [
+      210.0,
+      68.0
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "pivot": {
+    "file": "sprites/refined-pivot.png",
+    "sizePx": [
+      381,
+      277
+    ],
+    "originPx": [
+      190.5,
+      138.5
+    ],
+    "pivotPx": [
+      190.5,
+      138.5
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "mass": {
+    "file": "sprites/refined-mass.png",
+    "sizePx": [
+      284,
+      328
+    ],
+    "originPx": [
+      142.0,
+      164.0
+    ],
+    "pivotPx": [
+      142.0,
+      164.0
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "cradle": {
+    "file": "sprites/refined-cradle.png",
+    "sizePx": [
+      391,
+      247
+    ],
+    "originPx": [
+      195.5,
+      123.5
+    ],
+    "pivotPx": [
+      195.5,
+      123.5
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "gear": {
+    "file": "sprites/refined-gear.png",
+    "sizePx": [
+      360,
+      364
+    ],
+    "originPx": [
+      180.0,
+      182.0
+    ],
+    "pivotPx": [
+      180.0,
+      182.0
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "latch": {
+    "file": "sprites/refined-latch.png",
+    "sizePx": [
+      354,
+      222
+    ],
+    "originPx": [
+      177.0,
+      111.0
+    ],
+    "pivotPx": [
+      177.0,
+      111.0
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  },
+  "gateway": {
+    "file": "sprites/refined-gateway.png",
+    "sizePx": [
+      419,
+      389
+    ],
+    "originPx": [
+      209.5,
+      194.5
+    ],
+    "pivotPx": [
+      209.5,
+      194.5
+    ],
+    "collision": null,
+    "status": "draft; non-Vega collision and mechanical anchors require calibration"
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "version": "0.1.0",
+  "units": "source pixels; x right, y down; scale at runtime",
+  "objects": {
+    "vega-idle": {
+      "file": "sprites/vega-idle.png",
+      "sizePx": [
+        126,
+        111
+      ],
+      "originPx": [
+        63,
+        55.5
+      ],
+      "pivotPx": [
+        63,
+        55.5
+      ],
+      "collision": {
+        "type": "circle",
+        "center": [
+          63,
+          55.5
+        ],
+        "radius": 47.73
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        28,
+        124,
+        170,
+        238
+      ]
+    },
+    "vega-activate": {
+      "file": "sprites/vega-activate.png",
+      "sizePx": [
+        66,
+        59
+      ],
+      "originPx": [
+        33,
+        29.5
+      ],
+      "pivotPx": [
+        33,
+        29.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        430,
+        140,
+        514,
+        224
+      ]
+    },
+    "counterweight": {
+      "file": "sprites/counterweight.png",
+      "sizePx": [
+        77,
+        85
+      ],
+      "originPx": [
+        38.5,
+        42.5
+      ],
+      "pivotPx": [
+        38.5,
+        42.5
+      ],
+      "collision": {
+        "type": "box",
+        "center": [
+          38.5,
+          53.55
+        ],
+        "size": [
+          63.91,
+          52.7
+        ]
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        884,
+        132,
+        978,
+        234
+      ]
+    },
+    "gear-large": {
+      "file": "sprites/gear-large.png",
+      "sizePx": [
+        115,
+        119
+      ],
+      "originPx": [
+        57.5,
+        59.5
+      ],
+      "pivotPx": [
+        57.5,
+        59.5
+      ],
+      "collision": {
+        "type": "circle",
+        "center": [
+          57.5,
+          59.5
+        ],
+        "radius": 49.45
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        704,
+        291,
+        828,
+        417
+      ]
+    },
+    "gear-small": {
+      "file": "sprites/gear-small.png",
+      "sizePx": [
+        59,
+        59
+      ],
+      "originPx": [
+        29.5,
+        29.5
+      ],
+      "pivotPx": [
+        29.5,
+        29.5
+      ],
+      "collision": {
+        "type": "circle",
+        "center": [
+          29.5,
+          29.5
+        ],
+        "radius": 25.37
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        830,
+        300,
+        898,
+        367
+      ]
+    },
+    "pivot-wheel": {
+      "file": "sprites/pivot-wheel.png",
+      "sizePx": [
+        69,
+        72
+      ],
+      "originPx": [
+        34.5,
+        36
+      ],
+      "pivotPx": [
+        34.5,
+        36
+      ],
+      "collision": {
+        "type": "circle",
+        "center": [
+          34.5,
+          36
+        ],
+        "radius": 29.67
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        902,
+        297,
+        980,
+        380
+      ]
+    },
+    "linkage": {
+      "file": "sprites/linkage.png",
+      "sizePx": [
+        107,
+        54
+      ],
+      "originPx": [
+        53.5,
+        27
+      ],
+      "pivotPx": [
+        53.5,
+        27
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        1006,
+        416,
+        1124,
+        475
+      ]
+    },
+    "axle": {
+      "file": "sprites/axle.png",
+      "sizePx": [
+        82,
+        32
+      ],
+      "originPx": [
+        41,
+        16
+      ],
+      "pivotPx": [
+        41,
+        16
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        991,
+        296,
+        1084,
+        340
+      ]
+    },
+    "stone-tile": {
+      "file": "sprites/stone-tile.png",
+      "sizePx": [
+        149,
+        52
+      ],
+      "originPx": [
+        74.5,
+        26
+      ],
+      "pivotPx": [
+        74.5,
+        26
+      ],
+      "collision": {
+        "type": "segment",
+        "points": [
+          [
+            8.94,
+            8.32
+          ],
+          [
+            140.06,
+            8.32
+          ]
+        ],
+        "oneWay": true
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        25,
+        307,
+        180,
+        373
+      ]
+    },
+    "stone-arch": {
+      "file": "sprites/stone-arch.png",
+      "sizePx": [
+        123,
+        81
+      ],
+      "originPx": [
+        61.5,
+        40.5
+      ],
+      "pivotPx": [
+        61.5,
+        40.5
+      ],
+      "collision": {
+        "type": "segment",
+        "points": [
+          [
+            7.38,
+            12.96
+          ],
+          [
+            115.61999999999999,
+            12.96
+          ]
+        ],
+        "oneWay": true
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        449,
+        292,
+        576,
+        379
+      ]
+    },
+    "stone-bridge": {
+      "file": "sprites/stone-bridge.png",
+      "sizePx": [
+        266,
+        85
+      ],
+      "originPx": [
+        133,
+        42.5
+      ],
+      "pivotPx": [
+        133,
+        42.5
+      ],
+      "collision": {
+        "type": "segment",
+        "points": [
+          [
+            15.959999999999999,
+            13.6
+          ],
+          [
+            250.04,
+            13.6
+          ]
+        ],
+        "oneWay": true
+      },
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        23,
+        381,
+        292,
+        483
+      ]
+    },
+    "stone-stairs": {
+      "file": "sprites/stone-stairs.png",
+      "sizePx": [
+        154,
+        88
+      ],
+      "originPx": [
+        77,
+        44
+      ],
+      "pivotPx": [
+        77,
+        44
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        515,
+        380,
+        672,
+        480
+      ]
+    },
+    "column": {
+      "file": "sprites/column.png",
+      "sizePx": [
+        59,
+        107
+      ],
+      "originPx": [
+        29.5,
+        53.5
+      ],
+      "pivotPx": [
+        29.5,
+        53.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        143,
+        523,
+        204,
+        637
+      ]
+    },
+    "observatory": {
+      "file": "sprites/observatory.png",
+      "sizePx": [
+        118,
+        115
+      ],
+      "originPx": [
+        59,
+        57.5
+      ],
+      "pivotPx": [
+        59,
+        57.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        319,
+        518,
+        460,
+        638
+      ]
+    },
+    "libra-banner": {
+      "file": "sprites/libra-banner.png",
+      "sizePx": [
+        45,
+        103
+      ],
+      "originPx": [
+        22.5,
+        51.5
+      ],
+      "pivotPx": [
+        22.5,
+        51.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        572,
+        522,
+        625,
+        639
+      ]
+    },
+    "flower-cluster": {
+      "file": "sprites/flower-cluster.png",
+      "sizePx": [
+        115,
+        98
+      ],
+      "originPx": [
+        57.5,
+        49
+      ],
+      "pivotPx": [
+        57.5,
+        49
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        961,
+        524,
+        1092,
+        635
+      ]
+    },
+    "rock": {
+      "file": "sprites/rock.png",
+      "sizePx": [
+        83,
+        55
+      ],
+      "originPx": [
+        41.5,
+        27.5
+      ],
+      "pivotPx": [
+        41.5,
+        27.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        1140,
+        574,
+        1228,
+        637
+      ]
+    },
+    "crystal": {
+      "file": "sprites/crystal.png",
+      "sizePx": [
+        38,
+        61
+      ],
+      "originPx": [
+        19,
+        30.5
+      ],
+      "pivotPx": [
+        19,
+        30.5
+      ],
+      "collision": null,
+      "status": "draft-extracted",
+      "sourceCropPx": [
+        820,
+        575,
+        860,
+        638
+      ]
+    },
+    "beam-deck": {
+      "file": "sprites/beam-deck.png",
+      "sizePx": [
+        465,
+        45
+      ],
+      "originPx": [
+        232.5,
+        22.5
+      ],
+      "pivotPx": [
+        232.5,
+        22.5
+      ],
+      "collision": {
+        "type": "box",
+        "center": [
+          232.5,
+          22.5
+        ],
+        "size": [
+          465,
+          36
+        ]
+      },
+      "status": "draft-texture-strip"
+    }
+  },
+  "notes": "Draft collision and pivot estimates; null means decorative or assembly reference, not a physical body. Public runtime subset: decorative study entries excluded; original archive remains unchanged."
+}

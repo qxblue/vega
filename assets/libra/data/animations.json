@@ -1,0 +1,122 @@
+{
+  "vega-roll": {
+    "frames": [
+      "animations/vega-roll/00.png",
+      "animations/vega-roll/01.png",
+      "animations/vega-roll/02.png",
+      "animations/vega-roll/03.png",
+      "animations/vega-roll/04.png",
+      "animations/vega-roll/05.png",
+      "animations/vega-roll/06.png",
+      "animations/vega-roll/07.png",
+      "animations/vega-roll/08.png",
+      "animations/vega-roll/09.png",
+      "animations/vega-roll/10.png",
+      "animations/vega-roll/11.png",
+      "animations/vega-roll/12.png",
+      "animations/vega-roll/13.png",
+      "animations/vega-roll/14.png",
+      "animations/vega-roll/15.png",
+      "animations/vega-roll/16.png",
+      "animations/vega-roll/17.png",
+      "animations/vega-roll/18.png",
+      "animations/vega-roll/19.png",
+      "animations/vega-roll/20.png",
+      "animations/vega-roll/21.png",
+      "animations/vega-roll/22.png",
+      "animations/vega-roll/23.png"
+    ],
+    "fps": 24,
+    "loop": true,
+    "sizePx": [
+      384,
+      384
+    ],
+    "originPx": [
+      192.0,
+      192.0
+    ]
+  },
+  "vega-activate": {
+    "frames": [
+      "animations/vega-activate/00.png",
+      "animations/vega-activate/01.png",
+      "animations/vega-activate/02.png",
+      "animations/vega-activate/03.png",
+      "animations/vega-activate/04.png",
+      "animations/vega-activate/05.png",
+      "animations/vega-activate/06.png",
+      "animations/vega-activate/07.png",
+      "animations/vega-activate/08.png",
+      "animations/vega-activate/09.png",
+      "animations/vega-activate/10.png",
+      "animations/vega-activate/11.png"
+    ],
+    "fps": 12,
+    "loop": false,
+    "sizePx": [
+      384,
+      384
+    ],
+    "originPx": [
+      192.0,
+      192.0
+    ]
+  },
+  "vega-celebrate": {
+    "frames": [
+      "animations/vega-celebrate/00.png",
+      "animations/vega-celebrate/01.png",
+      "animations/vega-celebrate/02.png",
+      "animations/vega-celebrate/03.png",
+      "animations/vega-celebrate/04.png",
+      "animations/vega-celebrate/05.png",
+      "animations/vega-celebrate/06.png",
+      "animations/vega-celebrate/07.png",
+      "animations/vega-celebrate/08.png",
+      "animations/vega-celebrate/09.png",
+      "animations/vega-celebrate/10.png",
+      "animations/vega-celebrate/11.png"
+    ],
+    "fps": 12,
+    "loop": false,
+    "sizePx": [
+      384,
+      384
+    ],
+    "originPx": [
+      192.0,
+      192.0
+    ]
+  },
+  "gateway-pulse": {
+    "frames": [
+      "animations/gateway-pulse/00.png",
+      "animations/gateway-pulse/01.png",
+      "animations/gateway-pulse/02.png",
+      "animations/gateway-pulse/03.png",
+      "animations/gateway-pulse/04.png",
+      "animations/gateway-pulse/05.png",
+      "animations/gateway-pulse/06.png",
+      "animations/gateway-pulse/07.png",
+      "animations/gateway-pulse/08.png",
+      "animations/gateway-pulse/09.png",
+      "animations/gateway-pulse/10.png",
+      "animations/gateway-pulse/11.png",
+      "animations/gateway-pulse/12.png",
+      "animations/gateway-pulse/13.png",
+      "animations/gateway-pulse/14.png",
+      "animations/gateway-pulse/15.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "sizePx": [
+      419,
+      389
+    ],
+    "originPx": [
+      209.5,
+      194.5
+    ]
+  }
+}

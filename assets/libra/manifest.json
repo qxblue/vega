@@ -1,0 +1,1410 @@
+{
+  "version": "0.3.0",
+  "scope": "Libra runtime staging; no game code or archive/source artwork",
+  "files": [
+    {
+      "path": "animations/gateway-pulse/00.png",
+      "size_bytes": 339766,
+      "format": "png",
+      "sha256": "d59a75f26aa3011050b1fc3408bffab9d23be2993f4612936b2b9b942092a8da",
+      "git_blob_sha": "c4abde2816e22c00173c8cf19c5b8fcf8b260603",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/01.png",
+      "size_bytes": 339562,
+      "format": "png",
+      "sha256": "42b5a50fc6289da405302f4f8b3f167b183907da641a3cd55b5651e53b74066e",
+      "git_blob_sha": "b91881d3354ad9ff38738f9a585fa724db3a9135",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/02.png",
+      "size_bytes": 338949,
+      "format": "png",
+      "sha256": "2328aee11ba7d30964185c8aa1b61c982b282b194a1ea1a1fc0f3d3c7c4cc23d",
+      "git_blob_sha": "35a95ee3025145b4cf3953bc34fbdab6b44db74d",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/03.png",
+      "size_bytes": 337765,
+      "format": "png",
+      "sha256": "858b08eb48a9fcfd58db2db73c1eb9fe7471f9bf82e5a4455305dc6ec3b8a761",
+      "git_blob_sha": "f9230c9243200f4cf48951ed289e2a32e225e383",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/04.png",
+      "size_bytes": 336753,
+      "format": "png",
+      "sha256": "f8ea000e786d83684072aa149bdf522065d12728d408ad6500bffee161d70797",
+      "git_blob_sha": "50719c8426c3f05fcf26ffcecd3f24e966a48c29",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/05.png",
+      "size_bytes": 335302,
+      "format": "png",
+      "sha256": "588ce66ae49b630f256f6a92c6929403c7141e78e4dd88c3a3ecc02da698e09f",
+      "git_blob_sha": "c4fdb7dbf82bf1db8db0b24a9f61e692dad74197",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/06.png",
+      "size_bytes": 334172,
+      "format": "png",
+      "sha256": "11cc8f9ebeb09bd5082970afa45721643566aa1c22317f13fb1bb3100eeb419b",
+      "git_blob_sha": "d8f879aa21f0da302945a1c490ca84575749f531",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/07.png",
+      "size_bytes": 333297,
+      "format": "png",
+      "sha256": "f7723689c6b2c10ddbdcc9dc708c819eaaaf40b885103e054de1d5686ebd4823",
+      "git_blob_sha": "7161e0d0bf04fddd6a4f33e0d9b3f6eb264f770f",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/08.png",
+      "size_bytes": 333128,
+      "format": "png",
+      "sha256": "12223d180f158a5fc333a09786090ececf2ab72526e8f65ff90bdf4076d452d7",
+      "git_blob_sha": "1bf4c5474446ee67e23f77fabe38b2307fa72db4",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/09.png",
+      "size_bytes": 333297,
+      "format": "png",
+      "sha256": "f7723689c6b2c10ddbdcc9dc708c819eaaaf40b885103e054de1d5686ebd4823",
+      "git_blob_sha": "7161e0d0bf04fddd6a4f33e0d9b3f6eb264f770f",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/10.png",
+      "size_bytes": 334172,
+      "format": "png",
+      "sha256": "11cc8f9ebeb09bd5082970afa45721643566aa1c22317f13fb1bb3100eeb419b",
+      "git_blob_sha": "d8f879aa21f0da302945a1c490ca84575749f531",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/11.png",
+      "size_bytes": 335302,
+      "format": "png",
+      "sha256": "588ce66ae49b630f256f6a92c6929403c7141e78e4dd88c3a3ecc02da698e09f",
+      "git_blob_sha": "c4fdb7dbf82bf1db8db0b24a9f61e692dad74197",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/12.png",
+      "size_bytes": 336753,
+      "format": "png",
+      "sha256": "f8ea000e786d83684072aa149bdf522065d12728d408ad6500bffee161d70797",
+      "git_blob_sha": "50719c8426c3f05fcf26ffcecd3f24e966a48c29",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/13.png",
+      "size_bytes": 337765,
+      "format": "png",
+      "sha256": "858b08eb48a9fcfd58db2db73c1eb9fe7471f9bf82e5a4455305dc6ec3b8a761",
+      "git_blob_sha": "f9230c9243200f4cf48951ed289e2a32e225e383",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/14.png",
+      "size_bytes": 338949,
+      "format": "png",
+      "sha256": "2328aee11ba7d30964185c8aa1b61c982b282b194a1ea1a1fc0f3d3c7c4cc23d",
+      "git_blob_sha": "35a95ee3025145b4cf3953bc34fbdab6b44db74d",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/gateway-pulse/15.png",
+      "size_bytes": 339562,
+      "format": "png",
+      "sha256": "42b5a50fc6289da405302f4f8b3f167b183907da641a3cd55b5651e53b74066e",
+      "git_blob_sha": "b91881d3354ad9ff38738f9a585fa724db3a9135",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/00.png",
+      "size_bytes": 191422,
+      "format": "png",
+      "sha256": "bc2a6e18e022173423abecd245984413b06c547c828e4b9b6a0038bf1017b482",
+      "git_blob_sha": "a23965c14cab5c9d8ec73e4aef72602074973c33",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/01.png",
+      "size_bytes": 198579,
+      "format": "png",
+      "sha256": "6ed5ff1a11c38a741ac5ee3cbd81e3862dfbbf73c9cc1403e77a95fb9d984a43",
+      "git_blob_sha": "43615fbd1136fc62a5fbaaaf93ea27f34945a9f9",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/02.png",
+      "size_bytes": 200947,
+      "format": "png",
+      "sha256": "9591a999eb0bc663ed3bcc3daba8db1fc6006986a14d3eb6ff7100519e82beb1",
+      "git_blob_sha": "8afbb02e91958c53a8a6f39f77627dd72f782576",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/03.png",
+      "size_bytes": 202149,
+      "format": "png",
+      "sha256": "044900b18131eec99d804e96a93fe7dffe97c96503ff422c88e085fd2d0a6bb4",
+      "git_blob_sha": "799a0e24d93ccefbd7b9245b1438cf998efd1ecf",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/04.png",
+      "size_bytes": 203098,
+      "format": "png",
+      "sha256": "d3e7e2db0089ceaaf708f6727938ee2f9b47889113ebdb170912fdea3adc52b0",
+      "git_blob_sha": "ae6d51cc55a38f07cfc3ecc079be941f16f71269",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/05.png",
+      "size_bytes": 203448,
+      "format": "png",
+      "sha256": "cba0b526ef34514d3d10625525346cce6baf4a01578dd5ecde4d2ab5598f40ce",
+      "git_blob_sha": "212d5864e11d75964d45154c76e2ab173081939c",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/06.png",
+      "size_bytes": 203448,
+      "format": "png",
+      "sha256": "cba0b526ef34514d3d10625525346cce6baf4a01578dd5ecde4d2ab5598f40ce",
+      "git_blob_sha": "212d5864e11d75964d45154c76e2ab173081939c",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/07.png",
+      "size_bytes": 203098,
+      "format": "png",
+      "sha256": "d3e7e2db0089ceaaf708f6727938ee2f9b47889113ebdb170912fdea3adc52b0",
+      "git_blob_sha": "ae6d51cc55a38f07cfc3ecc079be941f16f71269",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/08.png",
+      "size_bytes": 202149,
+      "format": "png",
+      "sha256": "044900b18131eec99d804e96a93fe7dffe97c96503ff422c88e085fd2d0a6bb4",
+      "git_blob_sha": "799a0e24d93ccefbd7b9245b1438cf998efd1ecf",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/09.png",
+      "size_bytes": 200947,
+      "format": "png",
+      "sha256": "9591a999eb0bc663ed3bcc3daba8db1fc6006986a14d3eb6ff7100519e82beb1",
+      "git_blob_sha": "8afbb02e91958c53a8a6f39f77627dd72f782576",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/10.png",
+      "size_bytes": 198579,
+      "format": "png",
+      "sha256": "6ed5ff1a11c38a741ac5ee3cbd81e3862dfbbf73c9cc1403e77a95fb9d984a43",
+      "git_blob_sha": "43615fbd1136fc62a5fbaaaf93ea27f34945a9f9",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-activate/11.png",
+      "size_bytes": 191422,
+      "format": "png",
+      "sha256": "bc2a6e18e022173423abecd245984413b06c547c828e4b9b6a0038bf1017b482",
+      "git_blob_sha": "a23965c14cab5c9d8ec73e4aef72602074973c33",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/00.png",
+      "size_bytes": 191368,
+      "format": "png",
+      "sha256": "7cc4ade7212bb9be555c3452f852122dd3f69d9eb3581f98202a3218bdd088c0",
+      "git_blob_sha": "f03fceffabc29b8391b1b6a1bbdbe78bf23acd64",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/01.png",
+      "size_bytes": 197989,
+      "format": "png",
+      "sha256": "228523c85b65d09ddb3405d05e9bd51d48010a86bc7c85eeff8d577e58cfeb3b",
+      "git_blob_sha": "673257a583a0eaaedbec20a83bd55e2ed321e458",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/02.png",
+      "size_bytes": 200315,
+      "format": "png",
+      "sha256": "fc5dba8708bdbc672abcc69d0e14e49072ee1eb2cee143bfb6cb052203ec170d",
+      "git_blob_sha": "9b288dbf62c57a6dd013de0433822dcd07b03d36",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/03.png",
+      "size_bytes": 201486,
+      "format": "png",
+      "sha256": "c939f46f068f201f450dc10c2c1f9ae429c2a8cba1ccc6ba43ef0c1b4fa517b1",
+      "git_blob_sha": "05d46f5f9fcedea4b5eef75ef46f7c5c71efb593",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/04.png",
+      "size_bytes": 202440,
+      "format": "png",
+      "sha256": "40c7058c247cda9054348211bc614d14830087925dd97ad8f78da4048d09bff3",
+      "git_blob_sha": "23322cd33eaeec009a9d4f73a861058af5db1949",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/05.png",
+      "size_bytes": 202900,
+      "format": "png",
+      "sha256": "9eaf80b6a11bcc087feeb0108902733fa0443380fe101d3e78c3bf2f7db57df6",
+      "git_blob_sha": "e38e8e0f6feeb86e903f860a5d3bd134e4e04472",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/06.png",
+      "size_bytes": 202900,
+      "format": "png",
+      "sha256": "9eaf80b6a11bcc087feeb0108902733fa0443380fe101d3e78c3bf2f7db57df6",
+      "git_blob_sha": "e38e8e0f6feeb86e903f860a5d3bd134e4e04472",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/07.png",
+      "size_bytes": 202440,
+      "format": "png",
+      "sha256": "40c7058c247cda9054348211bc614d14830087925dd97ad8f78da4048d09bff3",
+      "git_blob_sha": "23322cd33eaeec009a9d4f73a861058af5db1949",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/08.png",
+      "size_bytes": 201486,
+      "format": "png",
+      "sha256": "c939f46f068f201f450dc10c2c1f9ae429c2a8cba1ccc6ba43ef0c1b4fa517b1",
+      "git_blob_sha": "05d46f5f9fcedea4b5eef75ef46f7c5c71efb593",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/09.png",
+      "size_bytes": 200315,
+      "format": "png",
+      "sha256": "fc5dba8708bdbc672abcc69d0e14e49072ee1eb2cee143bfb6cb052203ec170d",
+      "git_blob_sha": "9b288dbf62c57a6dd013de0433822dcd07b03d36",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/10.png",
+      "size_bytes": 197989,
+      "format": "png",
+      "sha256": "228523c85b65d09ddb3405d05e9bd51d48010a86bc7c85eeff8d577e58cfeb3b",
+      "git_blob_sha": "673257a583a0eaaedbec20a83bd55e2ed321e458",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-celebrate/11.png",
+      "size_bytes": 191368,
+      "format": "png",
+      "sha256": "7cc4ade7212bb9be555c3452f852122dd3f69d9eb3581f98202a3218bdd088c0",
+      "git_blob_sha": "f03fceffabc29b8391b1b6a1bbdbe78bf23acd64",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/00.png",
+      "size_bytes": 191038,
+      "format": "png",
+      "sha256": "c57d0ea04cdbf4be9113abe3da1042a0719be05e21b409ca7d9a64b5b06cd193",
+      "git_blob_sha": "ba3308232fdd304b90a1f26b3ba1ced8eabd219e",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/01.png",
+      "size_bytes": 194169,
+      "format": "png",
+      "sha256": "fcfef32469326cd0eb5d1f75bd93de82efc85505f06a9b68afea01aeb47df124",
+      "git_blob_sha": "e43c2f5b703f5ebe33796bee9e45b14eb862606f",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/02.png",
+      "size_bytes": 194140,
+      "format": "png",
+      "sha256": "bdb112d1f384170a1a72e459fef3a22faefcea89895036692042d5cff279e766",
+      "git_blob_sha": "8ee1bba29ef6e900af290505a3726cd7ce47fc2d",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/03.png",
+      "size_bytes": 193392,
+      "format": "png",
+      "sha256": "8902100db88130a4c676d10318dd231618189c0e441d8c8fa37518e9bc427cd9",
+      "git_blob_sha": "fb27beaf2ce159f91e7c5531195ef8588a1187f7",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/04.png",
+      "size_bytes": 193709,
+      "format": "png",
+      "sha256": "0529f6204ece439ca55585af1b34db7ddc347d393ba545112532bc9999fa6495",
+      "git_blob_sha": "234bebfb80201df35c3b5709040c24072b532229",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/05.png",
+      "size_bytes": 193679,
+      "format": "png",
+      "sha256": "982db8fd6fe97d9588ab4e117d5ce11427fe9bf3e4c65fa2f7e77690a393ca3d",
+      "git_blob_sha": "b0696db4d62c312b23c64dd27b271a13ae4d25e1",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/06.png",
+      "size_bytes": 190870,
+      "format": "png",
+      "sha256": "696b18f4c8f730693108c53eb7efb6fda9d1f0190acfd1f257276584bd0ea12f",
+      "git_blob_sha": "cd7b2df42ed2683e94f660ad0a2f8084afd230a8",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/07.png",
+      "size_bytes": 193717,
+      "format": "png",
+      "sha256": "e7e38021202578202dda2836e0e490fbe64d90bdbfdc2c42db25587595cfc0a0",
+      "git_blob_sha": "2480935d57f3cc02fda00db6f1d04bb3a74bb6e3",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/08.png",
+      "size_bytes": 193784,
+      "format": "png",
+      "sha256": "7a1e689185b9c7bca6fec613c169f4690c50518e30fbc86a3438581538b9c15b",
+      "git_blob_sha": "38eb092f381d5601a634ee7be9317291b73ed6f1",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/09.png",
+      "size_bytes": 193524,
+      "format": "png",
+      "sha256": "9cf6810f838a892b42d0dcff954436215fdfa4b0960c525810dbc8e0d98d1f5a",
+      "git_blob_sha": "7d159b99386380e11e06d1a31be359c26aecb893",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/10.png",
+      "size_bytes": 193762,
+      "format": "png",
+      "sha256": "ddb16978673abded43a7f3150b42859f0b5a066318beee4174ab1518635ead65",
+      "git_blob_sha": "229e18125343ac01e5e0b6b47f9287ca5cab049f",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/11.png",
+      "size_bytes": 193931,
+      "format": "png",
+      "sha256": "2abd4615bdf37f9f39fb178a2a7b5eef55dcad9d63977f4f4cc48848a3db24b9",
+      "git_blob_sha": "f2ee7273147e3fa5421f612c4ce588e0bf03869f",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/12.png",
+      "size_bytes": 191041,
+      "format": "png",
+      "sha256": "73a431e121dafcaef790d8946a0e52b05e5b1c1950b2d18476280ae02709fdb0",
+      "git_blob_sha": "d5ef9dcf34bc7d2136851eac3df70c906c5b4676",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/13.png",
+      "size_bytes": 194191,
+      "format": "png",
+      "sha256": "b1c3bb50353cd9e98c7724e5e8f2a38f5708ce2cf1352c3ae959839b5e5e0195",
+      "git_blob_sha": "6fd5ef781c285b04d8cf04f83860ff950c86be57",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/14.png",
+      "size_bytes": 194084,
+      "format": "png",
+      "sha256": "32eee1b2bce1d5efde2e27714f04e5c96911d3e7d4755afaccdc1195739154d0",
+      "git_blob_sha": "c5ea43e72c3daefb88d2959a74bfdc96133cd3db",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/15.png",
+      "size_bytes": 193324,
+      "format": "png",
+      "sha256": "c558edc770a3ddd3d7b004dbac8a102a7c6173a9c30798b194a9c86bdfb3608e",
+      "git_blob_sha": "6c4b831681760f9bd6d2bb4f6cad9048a21593f6",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/16.png",
+      "size_bytes": 193590,
+      "format": "png",
+      "sha256": "f8f1be74c3874365ee1e3409ec045c846149113b69c983e41dac2c14f335ef63",
+      "git_blob_sha": "41e88d301c91ddea537c8b51025c0aef1ede126f",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/17.png",
+      "size_bytes": 193651,
+      "format": "png",
+      "sha256": "ab6781bfae7186e6137e090b4145d7cf5d5023a4deec9f21f4f772d000aac5e5",
+      "git_blob_sha": "06960892cdcb1dc9b8729c95bda1f13a990b3d55",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/18.png",
+      "size_bytes": 190729,
+      "format": "png",
+      "sha256": "a12c482a15c62a543389d386b60befbff4cdae21fd690dc1af3655ff81b5d6cc",
+      "git_blob_sha": "b666da609acd7f0361d4a944e345683ac0d8e718",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/19.png",
+      "size_bytes": 193814,
+      "format": "png",
+      "sha256": "eb3cdd907da2376d0c3667c16dcbd35246b0d0ec02779e102a1396444bcd316e",
+      "git_blob_sha": "37e5fefd3ad48bc3e57fad09231cc8dd1fb795ab",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/20.png",
+      "size_bytes": 193861,
+      "format": "png",
+      "sha256": "8e6b5dee73a5e1a74e251e89b20e04c3539929d474ab11c04b086abb93720d46",
+      "git_blob_sha": "ede4b7c8ff940ea2fc52f74f1d5d643f2fea1218",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/21.png",
+      "size_bytes": 193535,
+      "format": "png",
+      "sha256": "b7e139c3eb770f1494cb5a80348865c652fd309408b16a672e134c1bac0bc125",
+      "git_blob_sha": "eea427a2326afbfb3f14d04d013da06db858e174",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/22.png",
+      "size_bytes": 193849,
+      "format": "png",
+      "sha256": "c6b5d724d52305b1896bcb8712dfbd7434cce19c328924eb5d2db11b74c2f53a",
+      "git_blob_sha": "b4df6a6c73bd492702f4d294cdeaaec17f11d089",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "animations/vega-roll/23.png",
+      "size_bytes": 193834,
+      "format": "png",
+      "sha256": "b57bee17f31d3907fad1150e51ac6f1d6bbc9c6d4789f84bdd169d8df730bc3b",
+      "git_blob_sha": "c169c58f946f537cdbd0f2260cdf587b5cc3ac49",
+      "dimensions_px": [
+        384,
+        384
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "data/animations.json",
+      "size_bytes": 3237,
+      "format": "json",
+      "sha256": "7cd87168dd399ea8b61e18a08b1d2569e94802b604652509854371add57c2b19",
+      "git_blob_sha": "73eabf60ddaef4150032a23212bf649ae24bd7e3",
+      "dependencies": [
+        "animations/vega-roll/00.png",
+        "animations/vega-roll/01.png",
+        "animations/vega-roll/02.png",
+        "animations/vega-roll/03.png",
+        "animations/vega-roll/04.png",
+        "animations/vega-roll/05.png",
+        "animations/vega-roll/06.png",
+        "animations/vega-roll/07.png",
+        "animations/vega-roll/08.png",
+        "animations/vega-roll/09.png",
+        "animations/vega-roll/10.png",
+        "animations/vega-roll/11.png",
+        "animations/vega-roll/12.png",
+        "animations/vega-roll/13.png",
+        "animations/vega-roll/14.png",
+        "animations/vega-roll/15.png",
+        "animations/vega-roll/16.png",
+        "animations/vega-roll/17.png",
+        "animations/vega-roll/18.png",
+        "animations/vega-roll/19.png",
+        "animations/vega-roll/20.png",
+        "animations/vega-roll/21.png",
+        "animations/vega-roll/22.png",
+        "animations/vega-roll/23.png",
+        "animations/vega-activate/00.png",
+        "animations/vega-activate/01.png",
+        "animations/vega-activate/02.png",
+        "animations/vega-activate/03.png",
+        "animations/vega-activate/04.png",
+        "animations/vega-activate/05.png",
+        "animations/vega-activate/06.png",
+        "animations/vega-activate/07.png",
+        "animations/vega-activate/08.png",
+        "animations/vega-activate/09.png",
+        "animations/vega-activate/10.png",
+        "animations/vega-activate/11.png",
+        "animations/vega-celebrate/00.png",
+        "animations/vega-celebrate/01.png",
+        "animations/vega-celebrate/02.png",
+        "animations/vega-celebrate/03.png",
+        "animations/vega-celebrate/04.png",
+        "animations/vega-celebrate/05.png",
+        "animations/vega-celebrate/06.png",
+        "animations/vega-celebrate/07.png",
+        "animations/vega-celebrate/08.png",
+        "animations/vega-celebrate/09.png",
+        "animations/vega-celebrate/10.png",
+        "animations/vega-celebrate/11.png",
+        "animations/gateway-pulse/00.png",
+        "animations/gateway-pulse/01.png",
+        "animations/gateway-pulse/02.png",
+        "animations/gateway-pulse/03.png",
+        "animations/gateway-pulse/04.png",
+        "animations/gateway-pulse/05.png",
+        "animations/gateway-pulse/06.png",
+        "animations/gateway-pulse/07.png",
+        "animations/gateway-pulse/08.png",
+        "animations/gateway-pulse/09.png",
+        "animations/gateway-pulse/10.png",
+        "animations/gateway-pulse/11.png",
+        "animations/gateway-pulse/12.png",
+        "animations/gateway-pulse/13.png",
+        "animations/gateway-pulse/14.png",
+        "animations/gateway-pulse/15.png"
+      ]
+    },
+    {
+      "path": "data/effects.json",
+      "size_bytes": 246,
+      "format": "json",
+      "sha256": "41985df429d8169354fea59feb91560aa3f6ac0dbacf6f1b9229946d0095f931",
+      "git_blob_sha": "a9a2d0372684ed10043e62837e8696568ee52c37",
+      "dependencies": [
+        "effects/contact-shadow.png",
+        "effects/blue-glow.png",
+        "effects/gold-glow.png"
+      ]
+    },
+    {
+      "path": "data/objects.json",
+      "size_bytes": 8656,
+      "format": "json",
+      "sha256": "7c610e9d9fc21ee2285f47b9c7ed8dc3b4a444f6d43bb17a876d652001c8d710",
+      "git_blob_sha": "eb107a55ce7ebd5bc3a552ffcc7017f9bbbfb6c6",
+      "derived": true,
+      "dependencies": [
+        "sprites/vega-idle.png",
+        "sprites/vega-activate.png",
+        "sprites/counterweight.png",
+        "sprites/gear-large.png",
+        "sprites/gear-small.png",
+        "sprites/pivot-wheel.png",
+        "sprites/linkage.png",
+        "sprites/axle.png",
+        "sprites/stone-tile.png",
+        "sprites/stone-arch.png",
+        "sprites/stone-bridge.png",
+        "sprites/stone-stairs.png",
+        "sprites/column.png",
+        "sprites/observatory.png",
+        "sprites/libra-banner.png",
+        "sprites/flower-cluster.png",
+        "sprites/rock.png",
+        "sprites/crystal.png",
+        "sprites/beam-deck.png"
+      ]
+    },
+    {
+      "path": "data/parallax.json",
+      "size_bytes": 633,
+      "format": "json",
+      "sha256": "2ba3cf830a660ab16a3ed58a60b3a9fdedf467d98106aa89e9a8b802b831b6d3",
+      "git_blob_sha": "d2289697b226eb2e2314ca6639f018a1c3bd7e33",
+      "dependencies": [
+        "scenery/parallax/sky-mountains-repeat.webp",
+        "scenery/parallax/aqueduct-waterfalls-repeat.webp",
+        "scenery/parallax/mist-valley-repeat.webp"
+      ]
+    },
+    {
+      "path": "data/refined-objects.json",
+      "size_bytes": 2529,
+      "format": "json",
+      "sha256": "4ec3dc2ab9d016dd09124010fe984f3afb860a1ec451a7890e35b028a9ecf409",
+      "git_blob_sha": "8eb9bcdb58f1bd3a990b9accc9a0eeac06011c5b",
+      "dependencies": [
+        "sprites/refined-vega.png",
+        "sprites/refined-deck.png",
+        "sprites/refined-pivot.png",
+        "sprites/refined-mass.png",
+        "sprites/refined-cradle.png",
+        "sprites/refined-gear.png",
+        "sprites/refined-latch.png",
+        "sprites/refined-gateway.png"
+      ]
+    },
+    {
+      "path": "effects/blue-glow.png",
+      "size_bytes": 12994,
+      "format": "png",
+      "sha256": "557b1b1bf852a9b85376071694eb9c99fdcb12694a955a941c327b78917cae77",
+      "git_blob_sha": "3ed480dd3d6a12f4e3d7bc9702d04c62fe3bc721",
+      "dimensions_px": [
+        256,
+        256
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "effects/contact-shadow.png",
+      "size_bytes": 5003,
+      "format": "png",
+      "sha256": "d5a54bcba0543f565f05e659a6280f1d871ff8ba69b3d03c04e224efb7d390c4",
+      "git_blob_sha": "332626214b56cfadd9d82fb8dee93f1be0dc967b",
+      "dimensions_px": [
+        256,
+        96
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "effects/gold-glow.png",
+      "size_bytes": 12996,
+      "format": "png",
+      "sha256": "bb68a8df0c2c19c0678204d1f2ffc5c46adbfb118a59472ff8a1500e5c189ac9",
+      "git_blob_sha": "a31081e354b73ad60f16ffe5d21d2642481353b6",
+      "dimensions_px": [
+        256,
+        256
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/aqueduct-waterfalls.webp",
+      "size_bytes": 17560,
+      "format": "webp",
+      "sha256": "4f5b122dd22f188ab706547a7fca3a4d2f2fddd9e5c95a188e828ee43ae2f2a0",
+      "git_blob_sha": "78388f941cac016c04d7acce195e1c06244d0583",
+      "dimensions_px": [
+        546,
+        65
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/mist-valley.webp",
+      "size_bytes": 6796,
+      "format": "webp",
+      "sha256": "3efa63b0de0a951ddd03ddfd21fdfecf5eb5695f7c6bf0bb742221d1d21305db",
+      "git_blob_sha": "677f6135a00a8af0339665b53bd3a27dca1dccb1",
+      "dimensions_px": [
+        546,
+        58
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/parallax/aqueduct-waterfalls-repeat.webp",
+      "size_bytes": 104458,
+      "format": "webp",
+      "sha256": "90963462904e6a09b4243ad729d39674fbd4836be1012fc7141c55acdbe3520e",
+      "git_blob_sha": "e110bdec18c6e14eb635ada547fb0abc95673517",
+      "dimensions_px": [
+        1092,
+        65
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/parallax/mist-valley-repeat.webp",
+      "size_bytes": 50924,
+      "format": "webp",
+      "sha256": "8d6d5ba7b9eee4c19c3112885b81fdd4d1d13eebf514fd08e8456b133a458bbe",
+      "git_blob_sha": "409dbc350ce746a90cbb5d3e91f982d6eff7cae3",
+      "dimensions_px": [
+        1092,
+        58
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/parallax/sky-mountains-repeat.webp",
+      "size_bytes": 117084,
+      "format": "webp",
+      "sha256": "0e97fa6c21d591c80925da0c5c1383237f4ae8676dd7451c1802a633e4b450a0",
+      "git_blob_sha": "444c86361180ea004328b0adc4666ee6ee588e25",
+      "dimensions_px": [
+        1092,
+        73
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "scenery/sky-mountains.webp",
+      "size_bytes": 17822,
+      "format": "webp",
+      "sha256": "0ce529b2cab8036086082c9846adcab143519003cdb2ebfa89eb3e67ad0ecca3",
+      "git_blob_sha": "5974dcf017b68f18495eb3621955fbb6867dd13c",
+      "dimensions_px": [
+        546,
+        73
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/axle.png",
+      "size_bytes": 5565,
+      "format": "png",
+      "sha256": "0fb352e5991b2e5879ca01ccddc8b9b0974567970733cff8a8a547f381407d0e",
+      "git_blob_sha": "a31479fe4c90ef885dc5c0ba15dbd713142ddb02",
+      "dimensions_px": [
+        82,
+        32
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/beam-deck.png",
+      "size_bytes": 31236,
+      "format": "png",
+      "sha256": "0fd0b7e6aeabb944521e39d5113b995884a520a02dc7caf4750992c3d80bdbc3",
+      "git_blob_sha": "7cfff593eacbebcdb184c8fb242a774e66a560ce",
+      "dimensions_px": [
+        465,
+        45
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/column.png",
+      "size_bytes": 11967,
+      "format": "png",
+      "sha256": "919a050f1506ef0874b7058411c273ad2f75fabb1b0f1057f2e12f84ed25fd3a",
+      "git_blob_sha": "0ed4000f2486fc18d44561d534d3f0d4ed857223",
+      "dimensions_px": [
+        59,
+        107
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/counterweight.png",
+      "size_bytes": 14461,
+      "format": "png",
+      "sha256": "304b72b51e398cb452cec1591df2a461c2349390f63bca62c1ca2775cf4457e7",
+      "git_blob_sha": "7e3947ed30281cb5eadc7783b1b5a702afb6edc5",
+      "dimensions_px": [
+        77,
+        85
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/crystal.png",
+      "size_bytes": 6063,
+      "format": "png",
+      "sha256": "48e4f9eaa3bd84e7bd35823328ffc19dcb7a3b99d6eddc1200f9623236a5098a",
+      "git_blob_sha": "9fb8e7ebf24b38b2e606ef87985dc190dda60867",
+      "dimensions_px": [
+        38,
+        61
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/flower-cluster.png",
+      "size_bytes": 29125,
+      "format": "png",
+      "sha256": "aa7e9a50d9a19ce210b1e9fca2cbcfb922dc3f7e87616869dcfa5f6fa5a37a48",
+      "git_blob_sha": "02259cabfdb26673903c1da7dd36e01b95361685",
+      "dimensions_px": [
+        115,
+        98
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/gear-large.png",
+      "size_bytes": 31359,
+      "format": "png",
+      "sha256": "c6939dea3df599352eeff5b05bab0a68b03278ea92120935d58b372ed394995b",
+      "git_blob_sha": "20fe86f2ede715f261f72047028b218081c5aa86",
+      "dimensions_px": [
+        115,
+        119
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/gear-small.png",
+      "size_bytes": 9340,
+      "format": "png",
+      "sha256": "fe79da001a0f364ad73c63f2f652b25743b902eddfc457ce3667006a0ef1a411",
+      "git_blob_sha": "4c1b345fedb60f6822b04457a0784a9dd9dd03af",
+      "dimensions_px": [
+        59,
+        59
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/libra-banner.png",
+      "size_bytes": 10425,
+      "format": "png",
+      "sha256": "204d68d058ee0a915e2a2a9fa160aba2e2db12011ea717951edaaa9f1f6882a9",
+      "git_blob_sha": "6a20dab03605b5f23c53714bd48591bd54f5562c",
+      "dimensions_px": [
+        45,
+        103
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/linkage.png",
+      "size_bytes": 11222,
+      "format": "png",
+      "sha256": "69e280deff0d0f1c1a6b98f40c77f952a8f6805abb99f4e6f7344f01e4bb953f",
+      "git_blob_sha": "1d62658f96e901f3144405156563e50795cfa8aa",
+      "dimensions_px": [
+        107,
+        54
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/observatory.png",
+      "size_bytes": 33486,
+      "format": "png",
+      "sha256": "73d49b712d666c311e8143879eca6391e05a0f4da521a86721a4b33bf5faae05",
+      "git_blob_sha": "a6364be13187642b4d40b9aab31bbbcaf8f85bf7",
+      "dimensions_px": [
+        118,
+        115
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/pivot-wheel.png",
+      "size_bytes": 12824,
+      "format": "png",
+      "sha256": "7e71136685af21aabe4af0fe232fd200872278c3fe6ff893c266f95f9cf8acb8",
+      "git_blob_sha": "665b442f425d26f56106f3c9ebf002236d582e87",
+      "dimensions_px": [
+        69,
+        72
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-cradle.png",
+      "size_bytes": 198105,
+      "format": "png",
+      "sha256": "8240c51f9763a0675a4fbd2476bc5ddc1b306e7d014d1ef73c5d186ceb8d28f4",
+      "git_blob_sha": "bf2b0e904999153b247f421fab956013f0e9372b",
+      "dimensions_px": [
+        391,
+        247
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-deck.png",
+      "size_bytes": 102421,
+      "format": "png",
+      "sha256": "c10c6f5e32a9e0b2075b3bd7837fc7657781496cdb7bd43e9c410ec2af2e74e7",
+      "git_blob_sha": "e24b3d91e1f7a80697b57c3da91a06887c07ffe6",
+      "dimensions_px": [
+        420,
+        136
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-gateway.png",
+      "size_bytes": 339766,
+      "format": "png",
+      "sha256": "d59a75f26aa3011050b1fc3408bffab9d23be2993f4612936b2b9b942092a8da",
+      "git_blob_sha": "c4abde2816e22c00173c8cf19c5b8fcf8b260603",
+      "dimensions_px": [
+        419,
+        389
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-gear.png",
+      "size_bytes": 255902,
+      "format": "png",
+      "sha256": "ba6c88f19f4757aeea628a5ea26dc7c808ab9c2eb3f946b83fc9eca842145d87",
+      "git_blob_sha": "8c2d4bb994f9db2917a5080b3e68d8202a700250",
+      "dimensions_px": [
+        360,
+        364
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-latch.png",
+      "size_bytes": 152053,
+      "format": "png",
+      "sha256": "ffc74250f474df63fd7ad6a17d19178b43569a44c065c2d2b707f91b2cc449fc",
+      "git_blob_sha": "048a96f234b6da8acedce6600ae60bb6f5f25368",
+      "dimensions_px": [
+        354,
+        222
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-mass.png",
+      "size_bytes": 178320,
+      "format": "png",
+      "sha256": "9671f8e3e5b935746f42caa73aa51515a9a1b527cf2896f12b1529f212ec900d",
+      "git_blob_sha": "ce4a14f5d17c75d018da10069ed55460308926c3",
+      "dimensions_px": [
+        284,
+        328
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-pivot.png",
+      "size_bytes": 196812,
+      "format": "png",
+      "sha256": "e30cb9c5db3b79c09a9aab85c3175a8943933aa816531e70b2d69e141fb52e73",
+      "git_blob_sha": "bb0bc345512ce5598a7099dc3df7f93e562b7c5c",
+      "dimensions_px": [
+        381,
+        277
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/refined-vega.png",
+      "size_bytes": 214309,
+      "format": "png",
+      "sha256": "2c57ac98fface98eb78347931ac7b2315014dd8be7d583bd13d679013ef618e0",
+      "git_blob_sha": "db2f45cdbde6eebe10cf5cc54e7771c73a5e846e",
+      "dimensions_px": [
+        331,
+        309
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/rock.png",
+      "size_bytes": 11733,
+      "format": "png",
+      "sha256": "b7a29d49f501648ad3abe3e6c2d90eeacc3e70765e036063a1d402f58884e05b",
+      "git_blob_sha": "c837bd4e6af19e26e80e2d8d5688a56c84552e57",
+      "dimensions_px": [
+        83,
+        55
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/stone-arch.png",
+      "size_bytes": 21915,
+      "format": "png",
+      "sha256": "ae14583b8b42b5200b8f72874d77f6ddca33a181fc3e8d14f03e19c0531655d3",
+      "git_blob_sha": "70b2dc95caead9022fd5ac397aa06800e78c2561",
+      "dimensions_px": [
+        123,
+        81
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/stone-bridge.png",
+      "size_bytes": 49509,
+      "format": "png",
+      "sha256": "0da36c0d20584805960b00520c38856c5b7e08539c42c05e1d2c13b75bd2a3af",
+      "git_blob_sha": "c591ec17bffc232b6646a139f1099160fd0ce4e1",
+      "dimensions_px": [
+        266,
+        85
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/stone-stairs.png",
+      "size_bytes": 31496,
+      "format": "png",
+      "sha256": "bdb16ca14ef0ab58b326615de3982c7470944af0656eeeeeedf2c51cf2969342",
+      "git_blob_sha": "59d45da243a0c8954b0af634125ed852d3d5708e",
+      "dimensions_px": [
+        154,
+        88
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/stone-tile.png",
+      "size_bytes": 19581,
+      "format": "png",
+      "sha256": "06ac5290d6fdd8145843e55fbcf573bf2c477fc35362f689e0f08079c244abc7",
+      "git_blob_sha": "2ba76b9b649823a4e171ca290b481c50901ba31b",
+      "dimensions_px": [
+        149,
+        52
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/vega-activate.png",
+      "size_bytes": 10605,
+      "format": "png",
+      "sha256": "9e8f2dc9574aa0e93875a3dcf48d76e93ce2f9c786fda532bf5cbbe94b01bef2",
+      "git_blob_sha": "09498085134a4248c7cb0380d79a580106177419",
+      "dimensions_px": [
+        66,
+        59
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "sprites/vega-idle.png",
+      "size_bytes": 34778,
+      "format": "png",
+      "sha256": "97b698013093422e41912c320689ff1a148bcec43ceff6ce33c9ff4a36116035",
+      "git_blob_sha": "73acb30cedd86a5bf10544ee91de271f29a190ad",
+      "dimensions_px": [
+        126,
+        111
+      ],
+      "dependencies": []
+    },
+    {
+      "path": "ui/fullscreen.svg",
+      "size_bytes": 311,
+      "format": "svg",
+      "sha256": "cc1d6ce9155a7936920f8c57a398f63aa381a1200a8ffe2f2d51e12cc1470630",
+      "git_blob_sha": "e17d5e9bdc4e1aa6d30d4e3db9ba1e60fbc9ed8e",
+      "dependencies": []
+    },
+    {
+      "path": "ui/libra.svg",
+      "size_bytes": 296,
+      "format": "svg",
+      "sha256": "0dd6e32f160b31fcbe546253bc64cd311d4b48aaf41d0029001284a68a765591",
+      "git_blob_sha": "709c8e9b2bed4ba50f8275db8f8eb49bc4f0526e",
+      "dependencies": []
+    },
+    {
+      "path": "ui/lock.svg",
+      "size_bytes": 306,
+      "format": "svg",
+      "sha256": "6c3f9d5e22ee92ae39b2f3dff689c99ffa432b9900d10ce2969750ebefbcf76c",
+      "git_blob_sha": "2c24c7682167338754b66c66e608640f7f8b6105",
+      "dependencies": []
+    },
+    {
+      "path": "ui/pause.svg",
+      "size_bytes": 273,
+      "format": "svg",
+      "sha256": "33623c108860768f32102b7476e30de5710d200246801822aac40bb734e7f87c",
+      "git_blob_sha": "da42f0bcdd7ace811d70a9ff1846c2a377ed005a",
+      "dependencies": []
+    },
+    {
+      "path": "ui/play.svg",
+      "size_bytes": 274,
+      "format": "svg",
+      "sha256": "5dc1a628a6a6e8c130c1f2221b0ad55d6c696272221dd1a2cbb60c380bfdeff0",
+      "git_blob_sha": "3b5004180716f5904d2211a79756d18d2a5eb883",
+      "dependencies": []
+    },
+    {
+      "path": "ui/reset.svg",
+      "size_bytes": 292,
+      "format": "svg",
+      "sha256": "40ce063cd4c1044c2324570c5ec6385f456897e4eb9add4cb935879810cf98f5",
+      "git_blob_sha": "eb607a3a1500b0dfbc0c6320208530f0aad96a0b",
+      "dependencies": []
+    },
+    {
+      "path": "ui/rewind.svg",
+      "size_bytes": 297,
+      "format": "svg",
+      "sha256": "2dd860e297f2abab19be6c4ac8870e84f4fe80ae08e8aee4325d84c0b8cee4b0",
+      "git_blob_sha": "95a7bf16736c641b933b391a40717dc2415b08fe",
+      "dependencies": []
+    }
+  ],
+  "notes": [
+    "Binary files and unfiltered metadata retain exact asset-library bytes.",
+    "objects.json is a public runtime subset excluding decorative study entries; original remains private.",
+    "Collision, pivots, scenery and animations are preliminary and require integration validation."
+  ]
+}
