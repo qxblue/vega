@@ -962,6 +962,45 @@
       "dependencies": []
     },
     {
+      "path": "scenery/first-pulse-distant.png",
+      "size_bytes": 541904,
+      "format": "png",
+      "sha256": "0c892717467ecbc1e3a73405f62cb0fb511d308beed1da197889adbe9835758a",
+      "git_blob_sha": "b7065ca00772930072861527341176298509423f",
+      "dimensions_px": [
+        925,
+        285
+      ],
+      "derived": true,
+      "dependencies": []
+    },
+    {
+      "path": "scenery/first-pulse-left-terrace.png",
+      "size_bytes": 344474,
+      "format": "png",
+      "sha256": "e04072d767934118f18c7bf693423a369077860c5a58cb07b3be826ba347f785",
+      "git_blob_sha": "d34bb947410d74e13989b75510d6a3d55a687dfe",
+      "dimensions_px": [
+        690,
+        218
+      ],
+      "derived": true,
+      "dependencies": []
+    },
+    {
+      "path": "scenery/first-pulse-right-terrace.png",
+      "size_bytes": 332740,
+      "format": "png",
+      "sha256": "3380f5502db6572691bf4dacd895204c4e8104024bfd2b9ff61bd4bcace515f5",
+      "git_blob_sha": "6fb3c8b16d73eb7c6e783b8a7b030b0192e595ba",
+      "dimensions_px": [
+        722,
+        212
+      ],
+      "derived": true,
+      "dependencies": []
+    },
+    {
       "path": "scenery/mist-valley.webp",
       "size_bytes": 6796,
       "format": "webp",
@@ -1405,6 +1444,7 @@
   "notes": [
     "Binary files and unfiltered metadata retain exact asset-library bytes.",
     "objects.json is a public runtime subset excluding decorative study entries; original remains private.",
-    "Collision, pivots, scenery and animations are preliminary and require integration validation."
+    "Collision, pivots, scenery and animations are preliminary and require integration validation.",
+    "Three derived scenery-only crops required by First Pulse v0.1.1; no full reference panorama is published."
   ]
 }
